@@ -4,8 +4,20 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import { constructMetadata } from '@/lib/seo';
 import { generateWebSiteSchema, generateOrganizationSchema } from '@/lib/schema';
+import GoogleAnalytics from '@/components/analytics/GoogleAnalytics';
 
-export const metadata: Metadata = constructMetadata();
+// Google Search Console HTML-tag verification and GA4 are configured with
+// environment variables in Vercel (Project → Settings → Environment Variables):
+//   NEXT_PUBLIC_GSC_VERIFICATION = content value of Google's meta tag
+//   NEXT_PUBLIC_GA_ID            = GA4 Measurement ID (G-XXXXXXXXXX)
+const gscVerification = process.env.NEXT_PUBLIC_GSC_VERIFICATION;
+const gaId = process.env.NEXT_PUBLIC_GA_ID;
+
+export const metadata: Metadata = {
+  ...constructMetadata(),
+  metadataBase: new URL('https://ai-tools-productivity-guide.vercel.app'),
+  ...(gscVerification ? { verification: { google: gscVerification } } : {}),
+};
 
 export default function RootLayout({
   children,
@@ -33,6 +45,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        {gaId && <GoogleAnalytics measurementId={gaId} />}
       </body>
     </html>
   );

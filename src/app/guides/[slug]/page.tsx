@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ARTICLES, getArticleBySlug } from '@/data/articles';
 import { getToolBySlug } from '@/data/tools';
 import { constructMetadata } from '@/lib/seo';
+import RichText from '@/components/content/RichText';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
 import { generateArticleSchema, generateFAQSchema } from '@/lib/schema';
 
@@ -158,10 +159,9 @@ export default async function GuideDetailPage({ params }: GuidePageProps) {
                   fontSize: '1.05rem',
                   lineHeight: '1.8',
                   color: 'var(--text-secondary)',
-                  whiteSpace: 'pre-line',
                 }}
               >
-                {section.content}
+                <RichText content={section.content} />
               </div>
             </section>
           ))}

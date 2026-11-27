@@ -4,10 +4,10 @@ export const ARTICLES: GuideArticle[] = [
   {
     slug: 'best-free-ai-tools-for-college-students',
     title: 'Best Free AI Tools for College Students: Tested for Academics & Study',
-    metaTitle: '10 Best Free AI Tools for College Students (Academic Study Stack)',
+    metaTitle: '10 Best Free AI Tools for College Students',
     metaDescription: 'Discover the best verified free AI tools for college students. Build an effective study stack for academic research, writing, coding, and presentations with zero budget.',
-    publishedDate: '2026-03-01',
-    lastUpdatedDate: '2026-03-01',
+    publishedDate: '2026-10-08',
+    lastUpdatedDate: '2026-11-27',
     authorName: 'Editorial Research Team',
     authorRole: 'Higher Education & SEO Technology Project',
     readTime: '8 min read',
@@ -30,7 +30,9 @@ export const ARTICLES: GuideArticle[] = [
         heading: 'Executive Summary: The Modern Student Study Stack',
         content: `University coursework demands diverse cognitive tasks: analyzing peer-reviewed literature, debugging algorithmic assignments, polishing argumentative essays, and preparing group project slide decks. Relying on a single general-purpose chatbot for all of these tasks invariably leads to friction—from fabricated academic citations to generic presentation bullet points.
 
-By combining specialized, zero-cost AI tools tailored for specific academic disciplines, college students can build an efficient workflow stack with zero subscription spend.`
+By combining specialized, zero-cost AI tools tailored for specific academic disciplines, college students can build an efficient workflow stack with zero subscription spend.
+
+Search results for "best AI tools" are crowded with sponsored listicles, so knowing how pages earn their rankings helps you judge what you read. Agencies that specialise in [search engine optimization services](https://seonalabs.com) explain how ranking signals work; this guide instead ranks tools only on verified free-tier limits and academic usefulness.`
       },
       {
         id: 'comparison-matrix',
@@ -50,7 +52,7 @@ By combining specialized, zero-cost AI tools tailored for specific academic disc
       {
         id: 'research-tools',
         heading: '1. Academic Research & Paper Synthesis (NotebookLM & Consensus)',
-        content: `The greatest hazard when using artificial intelligence in academic research is citation fabrication. General-purpose models frequently generate convincing paper titles, authors, and digital object identifiers (DOIs) that do not actually exist.
+        content: `The greatest hazard when using artificial intelligence in academic research is citation fabrication. General-purpose models frequently generate convincing paper titles, authors, and [digital object identifiers (DOIs)](https://en.wikipedia.org/wiki/Digital_object_identifier) that do not actually exist.
 
 **Google NotebookLM** circumvents this by using a "source-grounded" architecture. When preparing for an exam or writing a literature review, upload your textbook chapters, journal PDFs, or lecture slide decks. NotebookLM analyzes only your uploaded files, providing exact citations and inline page references for every claim.
 
@@ -111,10 +113,10 @@ Its responsive card canvas adjusts fluidly to text volume, avoiding cramped bull
   {
     slug: 'ai-tools-for-academic-research',
     title: 'AI Tools for Academic Research: A Guide to Literature Reviews & Papers',
-    metaTitle: 'AI Tools for Academic Research: Literature Reviews & Real Citations',
+    metaTitle: 'AI Tools for Academic Research with Real Citations',
     metaDescription: 'A comprehensive guide to using AI for academic research. Learn how to search scientific papers, extract data, and avoid hallucinations using Consensus, Elicit, and NotebookLM.',
-    publishedDate: '2026-03-01',
-    lastUpdatedDate: '2026-03-01',
+    publishedDate: '2026-10-08',
+    lastUpdatedDate: '2026-10-08',
     authorName: 'Academic Research Desk',
     authorRole: 'Educational SEO Project',
     readTime: '7 min read',
@@ -183,10 +185,10 @@ Researchers are expected to disclose AI use in their manuscript\'s Acknowledgmen
   {
     slug: 'ai-tools-with-citations',
     title: 'AI Tools That Cite Sources: 4 Free Tools to Stop Hallucinations',
-    metaTitle: 'Free AI Tools That Cite Sources & Research Papers Without Hallucinations',
+    metaTitle: 'Free AI Tools That Cite Sources (No Fake Refs)',
     metaDescription: 'Find verified free AI tools that provide real, clickable citations and DOI links. Stop hallucinated references with Perplexity, Consensus, and NotebookLM.',
-    publishedDate: '2026-03-01',
-    lastUpdatedDate: '2026-03-01',
+    publishedDate: '2026-10-08',
+    lastUpdatedDate: '2026-10-08',
     authorName: 'Editorial Research Team',
     authorRole: 'Educational SEO Project',
     readTime: '6 min read',
@@ -237,10 +239,10 @@ For academic and professional work, tools that include explicit, clickable citat
   {
     slug: 'free-ai-resume-builders',
     title: 'Free AI Resume Builders: Create ATS-Friendly Resumes Without Paywalls',
-    metaTitle: 'Free AI Resume Builders for Students & Job Seekers (No Hidden Fees)',
+    metaTitle: 'Free AI Resume Builders for Students (No Fees)',
     metaDescription: 'Discover verified free AI resume builders that allow free PDF exports. Learn how to format resumes for Applicant Tracking Systems (ATS) with zero budget.',
-    publishedDate: '2026-03-01',
-    lastUpdatedDate: '2026-03-01',
+    publishedDate: '2026-10-08',
+    lastUpdatedDate: '2026-10-08',
     authorName: 'Career Prep Desk',
     authorRole: 'Educational SEO Project',
     readTime: '6 min read',
@@ -288,10 +290,10 @@ Our testing verifies platforms that allow job seekers to draft and export clean,
   {
     slug: 'ai-tools-literature-review',
     title: 'AI Tools for Literature Review: Synthesize Academic Papers Faster',
-    metaTitle: 'How to Automate Literature Reviews with AI: Consensus, Elicit & NotebookLM',
+    metaTitle: 'AI Tools for Literature Review with Citations',
     metaDescription: 'Learn how to streamline literature reviews using specialized academic AI tools. Compare papers, extract findings, and synthesize research without hallucinations.',
-    publishedDate: '2026-03-01',
-    lastUpdatedDate: '2026-03-01',
+    publishedDate: '2026-10-08',
+    lastUpdatedDate: '2026-10-08',
     authorName: 'Academic Research Desk',
     authorRole: 'Educational SEO Project',
     readTime: '7 min read',

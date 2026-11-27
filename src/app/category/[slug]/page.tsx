@@ -78,6 +78,18 @@ export default async function CategoryDetailPage({ params }: CategoryPageProps) 
         <p style={{ fontSize: '1.15rem', color: 'var(--text-secondary)', lineHeight: '1.6', marginBottom: 'var(--space-4)' }}>
           {category.longDescription}
         </p>
+        {category.selectionGuide && (
+          <section aria-labelledby="how-to-choose" style={{ marginBottom: 'var(--space-4)' }}>
+            <h2 id="how-to-choose" style={{ fontSize: '1.2rem', marginBottom: 'var(--space-2)' }}>
+              How to Choose a Free {category.name} Tool
+            </h2>
+            {category.selectionGuide.map((para, i) => (
+              <p key={i} style={{ color: 'var(--text-secondary)', lineHeight: '1.7', marginBottom: 'var(--space-3)' }}>
+                {para}
+              </p>
+            ))}
+          </section>
+        )}
         <div style={{ display: 'flex', gap: 'var(--space-2)', flexWrap: 'wrap' }}>
           {category.focusKeywords.map((kw) => (
             <span

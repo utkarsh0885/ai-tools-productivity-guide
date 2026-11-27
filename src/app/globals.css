@@ -16,7 +16,7 @@
 
   --text-primary: #f8fafc;
   --text-secondary: #94a3b8;
-  --text-muted: #64748b;
+  --text-muted: #8494aa; /* raised for WCAG AA contrast (5.3:1 on surfaces) */
   --text-inverse: #0a0d14;
 
   --brand-primary: #3b82f6;
@@ -211,13 +211,13 @@ p {
 }
 
 .btn-primary {
-  background: var(--brand-primary);
+  background: var(--brand-primary-hover); /* #2563eb: 5.2:1 contrast with white text */
   color: #ffffff;
   box-shadow: 0 2px 4px rgba(59, 130, 246, 0.3);
 }
 
 .btn-primary:hover {
-  background: var(--brand-primary-hover);
+  background: #1d4ed8;
   color: #ffffff;
   box-shadow: var(--shadow-glow);
   transform: translateY(-1px);

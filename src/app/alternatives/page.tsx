@@ -4,7 +4,7 @@ import { constructMetadata } from '@/lib/seo';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
 
 export const metadata = constructMetadata({
-  title: 'Free Alternatives to Popular AI Tools | Zero-Cost Replacements',
+  title: 'Free Alternatives to Popular AI Tools',
   description: 'Discover verified free alternatives to expensive AI software. Find zero-cost replacements for ChatGPT, Cursor, GitHub Copilot, QuillBot, and Gamma.',
   canonicalPath: '/alternatives/',
 });

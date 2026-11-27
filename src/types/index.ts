@@ -20,7 +20,7 @@ export interface AITool {
   cons: string[];
   bestFor: string;
   editorialRating: number; // 1 to 5 scale
-  lastVerifiedDate: string; // ISO date string e.g. "2026-03-01"
+  lastVerifiedDate: string; // ISO date string e.g. "2026-10-08"
   tags: string[];
   logoIcon?: string;
   relatedToolSlugs?: string[];
@@ -37,6 +37,8 @@ export interface Category {
   metaDescription: string;
   iconName: string;
   focusKeywords: string[];
+  /** Optional editorial paragraphs shown under the hub intro (how to choose tools). */
+  selectionGuide?: string[];
 }
 
 export interface Comparison {

@@ -1,4 +1,4 @@
-import { SITE_CONFIG } from './seo';
+import { SITE_CONFIG, absoluteUrl } from './seo';
 import { AITool, GuideArticle } from '@/types';
 
 export function generateWebSiteSchema() {
@@ -23,7 +23,7 @@ export function generateOrganizationSchema() {
     '@type': 'Organization',
     name: SITE_CONFIG.name,
     url: SITE_CONFIG.url,
-    logo: `${SITE_CONFIG.url}/favicon.ico`,
+    logo: `${SITE_CONFIG.url}${SITE_CONFIG.logo}`,
     description: SITE_CONFIG.description,
   };
 }
@@ -36,7 +36,7 @@ export function generateBreadcrumbSchema(items: { name: string; item: string }[]
       '@type': 'ListItem',
       position: index + 1,
       name: item.name,
-      item: item.item.startsWith('http') ? item.item : `${SITE_CONFIG.url}${item.item}`,
+      item: item.item.startsWith('http') ? item.item : absoluteUrl(item.item),
     })),
   };
 }
@@ -81,10 +81,13 @@ export function generateArticleSchema(article: GuideArticle) {
     datePublished: article.publishedDate,
     dateModified: article.lastUpdatedDate,
     author: {
-      '@type': 'Person',
+      // Bylines are editorial desks, not individual people, so they are typed as Organization.
+      '@type': 'Organization',
       name: article.authorName,
-      jobTitle: article.authorRole,
+      description: article.authorRole,
+      url: `${SITE_CONFIG.url}/about`,
     },
+    image: `${SITE_CONFIG.url}${SITE_CONFIG.ogImage}`,
     publisher: {
       '@type': 'Organization',
       name: SITE_CONFIG.name,
@@ -120,7 +123,7 @@ export function generateItemListSchema(items: { name: string; url: string; posit
       '@type': 'ListItem',
       position: item.position,
       name: item.name,
-      url: item.url.startsWith('http') ? item.url : `${SITE_CONFIG.url}${item.url}`,
+      url: item.url.startsWith('http') ? item.url : absoluteUrl(item.url),
     })),
   };
 }

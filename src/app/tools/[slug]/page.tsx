@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { TOOLS, getToolBySlug } from '@/data/tools';
+import TrackedOutboundLink from '@/components/analytics/TrackedOutboundLink';
 import { constructMetadata } from '@/lib/seo';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
 import { generateSoftwareApplicationSchema } from '@/lib/schema';
@@ -23,8 +24,8 @@ export async function generateMetadata({ params }: ToolPageProps) {
   if (!tool) return {};
 
   return constructMetadata({
-    title: `${tool.name} Review & Free Tier Guide: What is Genuinely Free?`,
-    description: `${tool.name} analysis: ${tool.shortDescription} Transparent free tier breakdown, limits, key pros & cons, and verified alternatives.`,
+    title: `${tool.name} Free Tier Review: Limits, Pros & Cons`,
+    description: `${tool.name} free tier explained: ${tool.shortDescription} Limits, pros, cons and free alternatives.`,
     canonicalPath: `/tools/${tool.slug}/`,
   });
 }
@@ -240,14 +241,15 @@ export default async function ToolDetailPage({ params }: ToolPageProps) {
                 Opens external domain directly ({tool.officialUrl})
               </p>
             </div>
-            <a
+            <TrackedOutboundLink
               href={tool.officialUrl}
-              target="_blank"
+              toolName={tool.name}
+              location="tool_profile_cta"
               rel="noopener noreferrer nofollow"
               className="btn btn-primary"
             >
               Visit {tool.name} Official Website ↗
-            </a>
+            </TrackedOutboundLink>
           </section>
 
           {/* Related Tools Cross-Links */}

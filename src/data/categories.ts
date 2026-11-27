@@ -10,7 +10,11 @@ export const CATEGORIES: Category[] = [
     metaTitle: 'Best AI Tools for Study & Academics | Student Revision Stack',
     metaDescription: 'Explore verified free AI tools for studying, smart flashcards, exam preparation, and concept explanation tailored for university coursework.',
     iconName: 'GraduationCap',
-    focusKeywords: ['free ai tools for study', 'ai study stack', 'ai exam prep tools']
+    focusKeywords: ['free ai tools for study', 'ai study stack', 'ai exam prep tools'],
+    selectionGuide: [
+      "Study tools are most useful when they work from your own course material. Before relying on any AI study assistant, check whether it can read the lecture slides, PDFs, or notes you upload, and whether its answers point back to the exact page or slide they came from. Source-grounded answers are far easier to verify before an exam than answers drawn from general web training data.",
+      "When comparing free plans, look at three limits: how many documents or sources you can add, how many questions or generations you get per day, and whether flashcards or study guides can be exported. Use AI to test your recall and explain difficult concepts, not to write graded work, and always check your university's academic integrity policy first."
+    ]
   },
   {
     id: 'research',
@@ -76,7 +80,11 @@ export const CATEGORIES: Category[] = [
     metaTitle: 'Best Free AI Design Tools & Visual Generators',
     metaDescription: 'Curated list of free AI graphic design tools, banner makers, and visual mockup creators with transparent free tier allowances.',
     iconName: 'Palette',
-    focusKeywords: ['free ai design tools', 'best ai tools for graphic design free', 'ai visual tools']
+    focusKeywords: ['free ai design tools', 'best ai tools for graphic design free', 'ai visual tools'],
+    selectionGuide: [
+      "Most students need design tools for presentation visuals, posters, project banners, and simple diagrams rather than professional illustration. When choosing a free AI design tool, check the export resolution, whether a watermark is added to free downloads, and whether generated images may be used in academic or public projects under the tool's licence.",
+      "Free tiers in this category usually work on credits, so note how many generations each plan includes and how quickly credits reset. For coursework, keep a record of which images were AI-generated and acknowledge them where your institution requires it. Simple, consistent visuals almost always communicate better in a project than many decorative ones."
+    ]
   },
   {
     id: 'productivity',
@@ -87,7 +95,11 @@ export const CATEGORIES: Category[] = [
     metaTitle: 'AI Productivity Tools & Automated Workflow Utilities',
     metaDescription: 'Discover top free AI productivity tools, lecture transcribers, and task automation software for university students and knowledge workers.',
     iconName: 'Zap',
-    focusKeywords: ['ai productivity tools', 'best free ai meeting note taker', 'ai workflow automation free']
+    focusKeywords: ['ai productivity tools', 'best free ai meeting note taker', 'ai workflow automation free'],
+    selectionGuide: [
+      "Productivity tools save the most time on repetitive academic overhead: transcribing lectures and meetings, summarising long notes, and organising tasks across group projects. Before adopting one, check how many minutes of transcription the free plan allows each month, whether recordings can be imported or only captured live, and how long your files are stored.",
+      "Privacy matters in this category. Recording a lecture or group meeting may require consent from the lecturer or other participants, so confirm your institution's rules first. Prefer tools that let you export transcripts and notes in open formats such as text or PDF, so your work is not locked into one service when the free plan changes."
+    ]
   },
   {
     id: 'video-audio',
@@ -98,7 +110,11 @@ export const CATEGORIES: Category[] = [
     metaTitle: 'Free AI Video & Audio Editing Tools for Creators',
     metaDescription: 'Compare free AI video generators, audio enhancement utilities, and automated subtitle tools with verified free tier limits.',
     iconName: 'Video',
-    focusKeywords: ['free ai video editing tools', 'ai audio cleanup free', 'lecture transcription tools']
+    focusKeywords: ['free ai video editing tools', 'ai audio cleanup free', 'lecture transcription tools'],
+    selectionGuide: [
+      "Video and audio tools help with recorded presentations, podcast assignments, lecture clean-up, and subtitles for accessibility. The most important free-tier limits to compare are maximum export resolution, watermarks on exported videos, monthly minutes of processing, and whether subtitles can be downloaded as separate caption files.",
+      "For academic projects, automatic subtitles and transcripts also make your work accessible to viewers who are deaf or hard of hearing, and they make video content searchable. Always review machine-generated captions for names and technical terms, check the licence of any AI voice or music before publishing, and keep your original recordings as a backup."
+    ]
   },
   {
     id: 'everyday-work',
@@ -106,7 +122,7 @@ export const CATEGORIES: Category[] = [
     slug: 'everyday-work',
     shortDescription: 'Conversational web search, multi-model assistants, and everyday knowledge utilities.',
     longDescription: 'Smart search engines and general conversational AI assistants for daily problem-solving, fast fact-checking, and interactive information retrieval with real-time web citations.',
-    metaTitle: 'Everyday AI Tools & Smart Search Assistants | Daily Productivity',
+    metaTitle: 'Everyday AI Tools & Smart Search Assistants',
     metaDescription: 'Find verified conversational search engines and everyday AI assistants providing sourced web answers and daily knowledge retrieval.',
     iconName: 'Search',
     focusKeywords: ['everyday ai tools for productivity', 'smart search ai', 'sourced search assistant']

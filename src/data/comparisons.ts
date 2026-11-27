@@ -4,7 +4,7 @@ export const COMPARISONS: Comparison[] = [
   {
     slug: 'chatgpt-vs-claude',
     title: 'ChatGPT vs Claude: Complete Comparison for Students & Developers',
-    metaTitle: 'ChatGPT vs Claude Comparison: Academic Writing & Coding Evaluated',
+    metaTitle: 'ChatGPT vs Claude for Coding & Academic Writing',
     metaDescription: 'A transparent, objective comparison of ChatGPT and Claude. Evaluate their free access tiers, essay analysis strengths, and coding capabilities without bias.',
     toolASlug: 'chatgpt',
     toolBSlug: 'claude',
@@ -52,7 +52,7 @@ export const COMPARISONS: Comparison[] = [
       ],
       summaryVerdict: 'For general research and high daily query volume, ChatGPT is the more versatile utility. For serious academic writing critique and clean code generation, Claude offers superior stylistic nuance.'
     },
-    lastVerifiedDate: '2026-03-01'
+    lastVerifiedDate: '2026-10-08'
   },
   {
     slug: 'cursor-vs-copilot',
@@ -99,12 +99,12 @@ export const COMPARISONS: Comparison[] = [
       ],
       summaryVerdict: 'Cursor delivers a noticeably more modern AI editing experience with multi-file awareness. However, students with an active GitHub Student Developer Pack should take full advantage of their free Copilot license.'
     },
-    lastVerifiedDate: '2026-03-01'
+    lastVerifiedDate: '2026-10-08'
   },
   {
     slug: 'elicit-vs-consensus',
     title: 'Elicit vs Consensus: AI Literature Review & Research Engines',
-    metaTitle: 'Elicit vs Consensus: Which Academic AI Tool is Best for Research?',
+    metaTitle: 'Elicit vs Consensus: Best AI for Research?',
     metaDescription: 'A direct comparison of Elicit and Consensus for academic research. Compare literature review matrices, verified citations, Consensus Meters, and free credits.',
     toolASlug: 'elicit',
     toolBSlug: 'consensus',
@@ -146,12 +146,12 @@ export const COMPARISONS: Comparison[] = [
       ],
       summaryVerdict: 'Consensus is the ideal rapid search engine for discovering peer-reviewed claims. Elicit is the superior deep-work workbench for synthesizing complex literature review chapters.'
     },
-    lastVerifiedDate: '2026-03-01'
+    lastVerifiedDate: '2026-10-08'
   },
   {
     slug: 'perplexity-vs-gemini',
     title: 'Perplexity vs Google Gemini: Conversational Sourced Search',
-    metaTitle: 'Perplexity vs Google Gemini: AI Search & Sourced Answers Compared',
+    metaTitle: 'Perplexity vs Gemini: AI Search Compared',
     metaDescription: 'Compare Perplexity AI and Google Gemini for web research, source citations, multimodal analysis, and everyday student productivity.',
     toolASlug: 'perplexity',
     toolBSlug: 'perplexity', // compared with Google's native Gemini
@@ -193,7 +193,7 @@ export const COMPARISONS: Comparison[] = [
       ],
       summaryVerdict: 'Perplexity is the superior research tool for finding sourced facts and papers. Gemini is the more versatile assistant for general brainstorming within the Google ecosystem.'
     },
-    lastVerifiedDate: '2026-03-01'
+    lastVerifiedDate: '2026-10-08'
   },
   {
     slug: 'gamma-vs-tome',
@@ -240,7 +240,7 @@ export const COMPARISONS: Comparison[] = [
       ],
       summaryVerdict: 'Gamma is the clear recommendation for university students due to its practical PDF/PowerPoint export options and generous 400-credit starting allowance.'
     },
-    lastVerifiedDate: '2026-03-01'
+    lastVerifiedDate: '2026-10-08'
   }
 ];
 

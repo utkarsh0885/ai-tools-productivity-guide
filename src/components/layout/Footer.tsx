@@ -71,9 +71,9 @@ export default function Footer() {
 
           {/* Core Categories */}
           <div>
-            <h4 style={{ fontSize: '0.95rem', fontWeight: 700, marginBottom: 'var(--space-4)', color: 'var(--text-primary)' }}>
+            <h3 style={{ fontSize: '0.95rem', fontWeight: 700, marginBottom: 'var(--space-4)', color: 'var(--text-primary)' }}>
               Top Categories
-            </h4>
+            </h3>
             <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 'var(--space-2)' }}>
               {CATEGORIES.slice(0, 6).map((cat) => (
                 <li key={cat.slug}>
@@ -98,9 +98,9 @@ export default function Footer() {
 
           {/* Editorial & Decision Engines */}
           <div>
-            <h4 style={{ fontSize: '0.95rem', fontWeight: 700, marginBottom: 'var(--space-4)', color: 'var(--text-primary)' }}>
+            <h3 style={{ fontSize: '0.95rem', fontWeight: 700, marginBottom: 'var(--space-4)', color: 'var(--text-primary)' }}>
               Decision Engines
-            </h4>
+            </h3>
             <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 'var(--space-2)' }}>
               <li>
                 <Link href="/tools/" style={{ fontSize: '0.875rem', color: 'var(--text-secondary)' }}>
@@ -137,9 +137,9 @@ export default function Footer() {
 
           {/* Academic & Trust Links */}
           <div>
-            <h4 style={{ fontSize: '0.95rem', fontWeight: 700, marginBottom: 'var(--space-4)', color: 'var(--text-primary)' }}>
+            <h3 style={{ fontSize: '0.95rem', fontWeight: 700, marginBottom: 'var(--space-4)', color: 'var(--text-primary)' }}>
               Transparency & Ethics
-            </h4>
+            </h3>
             <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 'var(--space-2)' }}>
               <li>
                 <Link href="/about/" style={{ fontSize: '0.875rem', color: 'var(--text-secondary)' }}>

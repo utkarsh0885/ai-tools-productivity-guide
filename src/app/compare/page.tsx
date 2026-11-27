@@ -4,7 +4,7 @@ import { constructMetadata } from '@/lib/seo';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
 
 export const metadata = constructMetadata({
-  title: 'AI Tool Head-to-Head Comparisons | Objective Student Benchmarks',
+  title: 'AI Tool Comparisons for Students',
   description: 'Compare popular AI tools side-by-side. Unbiased evaluations of free access tiers, academic writing quality, coding capabilities, and user workflows.',
   canonicalPath: '/compare/',
 });

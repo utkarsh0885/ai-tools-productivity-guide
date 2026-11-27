@@ -49,7 +49,7 @@ export default function Header() {
               width: '32px',
               height: '32px',
               borderRadius: 'var(--radius-md)',
-              background: 'var(--brand-primary)',
+              background: 'var(--brand-primary-hover)',
               color: '#ffffff',
               fontSize: '0.95rem',
               fontWeight: 900,

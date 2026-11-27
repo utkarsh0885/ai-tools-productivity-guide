@@ -33,7 +33,7 @@ export const TOOLS: AITool[] = [
     ],
     bestFor: 'Academic researchers and university students synthesizing multiple peer-reviewed papers or study notes.',
     editorialRating: 4.8,
-    lastVerifiedDate: '2026-03-01',
+    lastVerifiedDate: '2026-10-08',
     tags: ['research', 'study-stack', 'source-grounded', 'citations', 'google'],
     relatedToolSlugs: ['perplexity', 'consensus', 'elicit'],
     relatedGuideSlugs: ['ai-tools-for-academic-research', 'best-free-ai-tools-for-college-students']
@@ -70,7 +70,7 @@ export const TOOLS: AITool[] = [
     ],
     bestFor: 'Fact-checking, rapid initial literature discovery, and daily information lookup with verified sources.',
     editorialRating: 4.7,
-    lastVerifiedDate: '2026-03-01',
+    lastVerifiedDate: '2026-10-08',
     tags: ['search', 'citations', 'everyday', 'fact-checking', 'academic-filter'],
     relatedToolSlugs: ['notebooklm', 'consensus', 'chatgpt'],
     relatedGuideSlugs: ['ai-tools-that-cite-sources', 'best-free-ai-tools-for-college-students']
@@ -107,7 +107,7 @@ export const TOOLS: AITool[] = [
     ],
     bestFor: 'College essays, academic paper drafting, nuanced code debugging, and deep textual analysis.',
     editorialRating: 4.6,
-    lastVerifiedDate: '2026-03-01',
+    lastVerifiedDate: '2026-10-08',
     tags: ['writing', 'coding', 'reasoning', 'artifacts', 'freemium'],
     relatedToolSlugs: ['chatgpt', 'cursor'],
     relatedGuideSlugs: ['best-free-ai-tools-for-college-students', 'ai-tools-for-academic-research']
@@ -144,7 +144,7 @@ export const TOOLS: AITool[] = [
     ],
     bestFor: 'General-purpose academic brainstorming, coding fundamentals, conversational study, and everyday tasks.',
     editorialRating: 4.6,
-    lastVerifiedDate: '2026-03-01',
+    lastVerifiedDate: '2026-10-08',
     tags: ['general-ai', 'brainstorming', 'multimodal', 'freemium', 'search'],
     relatedToolSlugs: ['claude', 'perplexity'],
     relatedGuideSlugs: ['best-free-ai-tools-for-college-students']
@@ -181,7 +181,7 @@ export const TOOLS: AITool[] = [
     ],
     bestFor: 'Computer science students and software developers building full-stack applications and multi-file codebases.',
     editorialRating: 4.9,
-    lastVerifiedDate: '2026-03-01',
+    lastVerifiedDate: '2026-10-08',
     tags: ['coding', 'ide', 'vs-code', 'developer-tools', 'autocomplete'],
     relatedToolSlugs: ['claude', 'chatgpt'],
     relatedGuideSlugs: ['best-free-ai-tools-for-college-students']
@@ -218,7 +218,7 @@ export const TOOLS: AITool[] = [
     ],
     bestFor: 'Writing literature reviews, verifying empirical scientific claims, and finding peer-reviewed sources for research papers.',
     editorialRating: 4.8,
-    lastVerifiedDate: '2026-03-01',
+    lastVerifiedDate: '2026-10-08',
     tags: ['research', 'scientific-papers', 'citations', 'evidence-based', 'literature-review'],
     relatedToolSlugs: ['elicit', 'notebooklm', 'perplexity'],
     relatedGuideSlugs: ['ai-tools-for-academic-research', 'ai-tools-literature-review']
@@ -255,7 +255,7 @@ export const TOOLS: AITool[] = [
     ],
     bestFor: 'PhD candidates, postgraduate researchers, and literature review synthesis across scientific disciplines.',
     editorialRating: 4.7,
-    lastVerifiedDate: '2026-03-01',
+    lastVerifiedDate: '2026-10-08',
     tags: ['literature-review', 'research', 'citations', 'data-extraction', 'phd-tools'],
     relatedToolSlugs: ['consensus', 'notebooklm'],
     relatedGuideSlugs: ['ai-tools-for-academic-research', 'ai-tools-literature-review']
@@ -292,7 +292,7 @@ export const TOOLS: AITool[] = [
     ],
     bestFor: 'Students and team project groups needing fast, visually engaging presentation decks from lecture notes or report outlines.',
     editorialRating: 4.6,
-    lastVerifiedDate: '2026-03-01',
+    lastVerifiedDate: '2026-10-08',
     tags: ['presentations', 'slides', 'deck-maker', 'freemium', 'student-projects'],
     relatedToolSlugs: ['chatgpt', 'claude'],
     relatedGuideSlugs: ['best-free-ai-tools-for-college-students']
@@ -329,7 +329,7 @@ export const TOOLS: AITool[] = [
     ],
     bestFor: 'Graduating seniors and college students building ATS-friendly resumes for internship and full-time campus placements.',
     editorialRating: 4.7,
-    lastVerifiedDate: '2026-03-01',
+    lastVerifiedDate: '2026-10-08',
     tags: ['resume', 'career', 'ats-friendly', 'job-search', 'placement-prep'],
     relatedToolSlugs: ['chatgpt', 'claude'],
     relatedGuideSlugs: ['free-ai-resume-builders']
@@ -366,7 +366,7 @@ export const TOOLS: AITool[] = [
     ],
     bestFor: 'College students recording university lectures, study group meetings, and researchers conducting audio interviews.',
     editorialRating: 4.5,
-    lastVerifiedDate: '2026-03-01',
+    lastVerifiedDate: '2026-10-08',
     tags: ['transcription', 'lecture-capture', 'notes', 'productivity', 'study-tools'],
     relatedToolSlugs: ['notebooklm', 'perplexity'],
     relatedGuideSlugs: ['best-free-ai-tools-for-college-students']

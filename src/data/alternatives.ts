@@ -16,14 +16,14 @@ export const ALTERNATIVES: AlternativeItem[] = [
       'Preference for specialized tools that focus exclusively on literature review or coding'
     ],
     alternativeToolSlugs: ['claude', 'perplexity', 'notebooklm', 'consensus'],
-    lastVerifiedDate: '2026-03-01'
+    lastVerifiedDate: '2026-10-08'
   },
   {
     targetToolName: 'Cursor AI',
     targetToolSlug: 'cursor',
     slug: 'cursor',
     title: 'Free Alternatives to Cursor AI (Free IDEs & Coding Extensions)',
-    metaTitle: 'Best Free Alternatives to Cursor AI for Developers & Students',
+    metaTitle: 'Free Alternatives to Cursor AI for Students',
     metaDescription: 'Explore the best free alternatives to Cursor AI. Compare free AI coding extensions, local autocomplete tools, and student developer benefits.',
     introText: 'Cursor has set a high standard for AI-native code editors, but users with low-specification laptops or those who hit monthly Hobby request caps often seek alternatives. There are several capable tools that integrate into standard VS Code or run with student licenses.',
     whyLookForAlternatives: [
@@ -33,14 +33,14 @@ export const ALTERNATIVES: AlternativeItem[] = [
       'Need for extensions compatible with existing JetBrains or Vim/Neovim setups'
     ],
     alternativeToolSlugs: ['claude', 'chatgpt'],
-    lastVerifiedDate: '2026-03-01'
+    lastVerifiedDate: '2026-10-08'
   },
   {
     targetToolName: 'GitHub Copilot',
     targetToolSlug: 'github-copilot',
     slug: 'github-copilot',
     title: 'Free Alternatives to GitHub Copilot (Zero-Cost Code Helpers)',
-    metaTitle: 'Free Alternatives to GitHub Copilot: Top Zero-Cost AI Assistants',
+    metaTitle: 'Free GitHub Copilot Alternatives for Students',
     metaDescription: 'Discover free alternatives to GitHub Copilot. Compare free-tier coding assistants, VS Code extensions, and student tools requiring no paid subscriptions.',
     introText: 'GitHub Copilot is one of the most recognized coding companions, but unless you possess a verified academic institution email address to qualify for the GitHub Student Developer Pack, it requires a recurring monthly subscription. Non-student programmers and unverified learners have access to powerful zero-cost coding companions.',
     whyLookForAlternatives: [
@@ -50,14 +50,14 @@ export const ALTERNATIVES: AlternativeItem[] = [
       'Interest in open-weight or privacy-preserving local developer assistants'
     ],
     alternativeToolSlugs: ['cursor', 'claude', 'chatgpt'],
-    lastVerifiedDate: '2026-03-01'
+    lastVerifiedDate: '2026-10-08'
   },
   {
     targetToolName: 'QuillBot',
     targetToolSlug: 'quillbot',
     slug: 'quillbot',
     title: 'Free Alternatives to QuillBot (Paraphrasing & Academic Editing)',
-    metaTitle: 'Best Free Alternatives to QuillBot for College & Academic Writing',
+    metaTitle: 'Free QuillBot Alternatives for Academic Writing',
     metaDescription: 'Find free alternatives to QuillBot for paraphrasing, grammar correction, and academic writing polish without aggressive word-limit paywalls.',
     introText: 'QuillBot is widely known among students for sentence rewriting and grammar checking. However, its free tier enforces strict word count caps per paste (often 125 words) and locks advanced vocabulary modes. Modern conversational models provide significantly more flexible academic writing assistance with zero word-count lockouts.',
     whyLookForAlternatives: [
@@ -67,7 +67,7 @@ export const ALTERNATIVES: AlternativeItem[] = [
       'Need for structural critique and argument flow rather than superficial synonym swapping'
     ],
     alternativeToolSlugs: ['claude', 'chatgpt', 'notebooklm'],
-    lastVerifiedDate: '2026-03-01'
+    lastVerifiedDate: '2026-10-08'
   },
   {
     targetToolName: 'Gamma App',
@@ -84,7 +84,7 @@ export const ALTERNATIVES: AlternativeItem[] = [
       'Need for presentation content generation from private, local document libraries'
     ],
     alternativeToolSlugs: ['chatgpt', 'claude', 'notebooklm'],
-    lastVerifiedDate: '2026-03-01'
+    lastVerifiedDate: '2026-10-08'
   }
 ];
 

@@ -3,7 +3,7 @@ import { constructMetadata } from '@/lib/seo';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
 
 export const metadata = constructMetadata({
-  title: 'About Our Educational Project | AI Tools & Productivity Guide',
+  title: 'About Our Free AI Tools Guide Project',
   description: 'Learn about the mission, methodology, and non-commercial educational framework behind the AI Tools & Productivity Guide project.',
   canonicalPath: '/about/',
 });
@@ -37,6 +37,26 @@ export default function AboutPage() {
           </p>
           <p style={{ lineHeight: '1.7', color: 'var(--text-secondary)', marginBottom: 'var(--space-4)' }}>
             <strong>AI Tools &amp; Productivity Guide</strong> was built as an academic case study for the <em>CSET489 Search Engine Optimization</em> curriculum to demonstrate that high-utility, transparent, and search-optimized publishing can outperform commercial affiliate spam without spending a single rupee.
+          </p>
+        </section>
+
+        <section style={{ marginBottom: 'var(--space-8)' }}>
+          <h2 style={{ fontSize: '1.4rem', marginBottom: 'var(--space-3)' }}>
+            Who Builds This Guide
+          </h2>
+          <p style={{ lineHeight: '1.7', color: 'var(--text-secondary)', marginBottom: 'var(--space-4)' }}>
+            The guide is researched, written, and maintained by Team GAUS, a group of four B.Tech Computer Science and Engineering students at Bennett University (School of Computer Science Engineering and Technology): Gargi Verma (project lead), Sania Mishra, Ashutosh Choudhary, and Utkarsh Singh. As students ourselves, we are the audience this directory is written for, and we use these tools for coursework, research, and coding projects.
+          </p>
+        </section>
+
+        <section style={{ marginBottom: 'var(--space-8)' }}>
+          <h2 style={{ fontSize: '1.4rem', marginBottom: 'var(--space-3)' }}>
+            How We Research and Verify Tools
+          </h2>
+          <p style={{ lineHeight: '1.7', color: 'var(--text-secondary)', marginBottom: 'var(--space-4)' }}>
+            Topics are chosen from keyword research on what students actually search for, such as free AI tools for college students, AI tools for academic research, and head-to-head comparisons like Cursor vs GitHub Copilot. For each tool we read the official pricing and documentation pages, sign up for the free plan where possible, and record the limits that matter to a student: daily message or credit caps, export restrictions, and whether a credit card is required. Each profile shows the date it was last verified, and pages are updated when a provider changes its free tier. Our full standards are described in the{' '}
+            <Link href="/editorial-policy/">editorial policy</Link>, and corrections can be sent through the{' '}
+            <Link href="/contact/">contact page</Link>.
           </p>
         </section>
 
