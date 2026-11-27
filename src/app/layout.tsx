@@ -10,7 +10,8 @@ import GoogleAnalytics from '@/components/analytics/GoogleAnalytics';
 // environment variables in Vercel (Project → Settings → Environment Variables):
 //   NEXT_PUBLIC_GSC_VERIFICATION = content value of Google's meta tag
 //   NEXT_PUBLIC_GA_ID            = GA4 Measurement ID (G-XXXXXXXXXX)
-const gscVerification = process.env.NEXT_PUBLIC_GSC_VERIFICATION;
+const googleSiteVerification = 'gwskAKi0ApNVBCj8DpOS_5klT3P_O1w1JRn5AvpYYTk';
+const gscVerification = process.env.NEXT_PUBLIC_GSC_VERIFICATION || googleSiteVerification;
 const gaId = process.env.NEXT_PUBLIC_GA_ID;
 
 export const metadata: Metadata = {
